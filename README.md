@@ -1,6 +1,6 @@
 # 🧠 DeepSeek Code Companion
 
-🚀 Your AI Pair Programmer with Debugging Superpowers, built with **Streamlit**, **LangChain**, and **Ollama**.  
+🚀 AI Pair Programmer with Debugging Superpowers, built with **Streamlit**, **LangChain**, and **Ollama**.  
 DeepSeek helps you write, debug, and document code interactively in a chat-like interface.
 
 ---
